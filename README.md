@@ -2,6 +2,8 @@
 
 **English** | [Italiano](README.it.md)
 
+![Rock Star Ate My Hamster, English version](docs/screenshot_en.png)
+
 A native port of *Rock Star Ate My Hamster* (Amiga, Codemasters 1989, by
 Colin Jones) built by **static recompilation**, with a complete Italian
 translation; the original English text is available too. The game's 68000
